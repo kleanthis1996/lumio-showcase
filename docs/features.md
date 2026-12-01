@@ -1,4 +1,4 @@
-<p align="center"><img src="../assets/branding/logo.svg" alt="LUMIO" width="260"></p>
+<p align="center"><img src="../assets/branding/logo.png" alt="LUMIO" width="260"></p>
 
 # Features
 
