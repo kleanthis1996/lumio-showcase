@@ -2,7 +2,7 @@
 
 # Gallery
 
-Real screens of the LUMIO TV app, the same app that runs on Android TV and LG webOS, shown with real titles from its add-ons.
+Real screens of the LUMIO TV app, the same app that runs on Android TV and LG webOS. They show LUMIO's built-in demo library, so the titles, artwork and profile names are fictional examples; with your own add-ons, LUMIO shows your films and series.
 
 ### Welcome
 <img src="../assets/showcase/tv-welcome.png" alt="Welcome: choose your language" width="100%">
@@ -33,8 +33,5 @@ Real screens of the LUMIO TV app, the same app that runs on Android TV and LG we
 
 ### Settings
 <img src="../assets/showcase/tv-settings.png" alt="Settings" width="100%">
-
-### Playback
-<img src="../assets/showcase/tv-playback.png" alt="Playback controls" width="100%">
 
 [← Back to LUMIO](../README.md)

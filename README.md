@@ -35,11 +35,11 @@ LUMIO is an independent entertainment app that makes finding and watching films 
   </tr>
   <tr>
     <td width="50%"><img src="assets/showcase/tv-profiles.png" alt="Who's watching? with profile pictures"><br><sub><b>Profiles.</b> A separate experience for every viewer.</sub></td>
-    <td width="50%"><img src="assets/showcase/tv-playback.png" alt="Playback with simple controls"><br><sub><b>Playback.</b> Simple controls, subtitles in your language.</sub></td>
+    <td width="50%"><img src="assets/showcase/tv-discover.png" alt="Discover: Suggest something, Surprise, Browse by genre and collections"><br><sub><b>Discover.</b> For when you don't know what to watch.</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub>Real screens of the LUMIO TV app, with real titles from its add-ons. <a href="docs/gallery.md">See every screen →</a></sub></p>
+<p align="center"><sub>Real screens of the LUMIO TV app, shown with its built-in demo library: the titles and artwork are fictional examples. <a href="docs/gallery.md">See every screen →</a></sub></p>
 
 <p align="center"><img src="assets/showcase/divider.svg" alt="" width="60%"></p>
 
@@ -81,6 +81,6 @@ LUMIO is in active development. Watch this repository for news, or share feedbac
 
 <p align="center"><img src="assets/showcase/divider.svg" alt="" width="60%"></p>
 
-<sub>LUMIO is an independent software project. It is not affiliated with, endorsed by, or officially connected to Stremio. LUMIO does not host or provide any media; it shows what the add-ons you choose provide. Film and series titles and artwork shown belong to their respective owners. Android TV and Google TV are trademarks of Google LLC; LG and webOS are trademarks of LG Electronics; iPad and iPhone are trademarks of Apple Inc.</sub>
+<sub>LUMIO is an independent software project. It is not affiliated with, endorsed by, or officially connected to Stremio. LUMIO does not host or provide any media; it shows what the add-ons you choose provide. Android TV and Google TV are trademarks of Google LLC; LG and webOS are trademarks of LG Electronics; iPad and iPhone are trademarks of Apple Inc.</sub>
 
 <sub>© 2026 LUMIO. All rights reserved. This repository presents the product; it does not contain or license the LUMIO software. See [NOTICE](NOTICE.md).</sub>
