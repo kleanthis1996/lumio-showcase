@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <sub>Android TV · LG webOS · iPad &amp; iPhone </sub>
+  <sub>Android TV · LG webOS · Mobile App </sub>
 </p>
 
 <br>
@@ -61,7 +61,7 @@ More in [Features](docs/features.md).
 | :-- | :-- |
 | Android TV and Google TV | **Preview** — installed by hand, not yet on Google Play |
 | LG webOS | **Preview** — installed in Developer Mode, not yet in the LG Content Store |
-| iPad and iPhone | **In development** — not yet on the App Store |
+| Mobile App | not yet on the App Store |
 
 Details in [Platforms](docs/platforms.md).
 
