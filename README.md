@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <sub>Android TV · LG webOS · iPad &amp; iPhone (in development)</sub>
+  <sub>Android TV · LG webOS · iPad &amp; iPhone </sub>
 </p>
 
 <br>
@@ -20,7 +20,7 @@ LUMIO is an independent entertainment app that makes finding and watching films 
 
 ## What is LUMIO?
 
-- **What it is:** an app for the living-room TV (and soon the iPad and iPhone) for browsing, choosing and playing films and series.
+- **What it is:** an app for the living-room TV for browsing, choosing and playing films and series.
 - **Who it is for:** everyone at home, including people who find streaming apps complicated. Large text, few buttons, clear choices, in Greek and English.
 - **What it solves:** less searching, less setup, fewer dead ends. Choose something, press Play, and LUMIO takes care of the rest.
 - **How it relates to Stremio:** LUMIO works with your existing Stremio account and the add-ons you have chosen. It hosts no content of its own.
