@@ -1,0 +1,24 @@
+name: Something isn't right
+description: Report a problem with this page, its images or links, or a preview build you were given.
+labels: [problem]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Please don't include passwords, account details or personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - This GitHub page
+        - Android TV / Google TV
+        - LG webOS
+        - iPad / iPhone

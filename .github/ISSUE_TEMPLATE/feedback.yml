@@ -1,0 +1,20 @@
+name: Feedback or idea
+description: Share an idea or tell us what you think of LUMIO.
+labels: [feedback]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your feedback
+      description: What would make LUMIO better for you?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android TV / Google TV
+        - LG webOS
+        - iPad / iPhone
+        - Not specific to a platform
